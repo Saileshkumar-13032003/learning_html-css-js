@@ -1,0 +1,251 @@
+/* .header{
+  text-align: center;
+  font-size: 2rem;
+  padding:20px;
+  border:4px solid dodgerblue;
+  background-color: #cde4f7;
+}
+
+.main{
+  display:flex;
+  flex:1;
+  border:4px solid dodgerblue;
+  
+}
+
+.sidebar{
+  display:flex;
+  flex-direction: column;
+  gap:30px;
+  flex:1;
+  border-right:4px solid dodgerblue;
+  padding:15px;
+}
+
+.sidebar a{
+  color:black;
+  text-decoration: none;
+}
+
+.content{
+  flex:3;
+  padding:20px;
+}
+
+.footer{
+  border: 4px solid dodgerblue;
+  padding: 15px;
+  font-size: 1.2rem;
+} */
+
+/* body{
+  background-color: aquamarine;
+  font-size: 80px;
+  font-family: poppins;
+}
+
+
+
+@media screen and (min-width:720px){
+  
+  body{
+    background-color: lightcoral;
+    font-size:150px;
+    font-family:'Times New Roman', Times, serif;
+  }
+}
+
+@media screen and (max-width:480px) {
+
+  body{
+
+    background-color: black;
+    color:white;
+    font-size:32px;
+
+    
+  }
+  
+}
+
+
+  */
+
+@keyframes Geass {
+
+  0% {
+    text-shadow:
+      0 0 5px rgb(36, 107, 36),
+      0 0 10px rgb(29, 189, 29),
+      0 0 20px rgb(51, 161, 51),
+      0 0 30px rgb(43, 150, 43),
+      0 0 40px rgb(83, 162, 83),
+      0 0 80px rgb(17, 247, 17);
+
+  }
+
+  10% {}
+
+  20% {}
+
+  50% {
+    text-shadow:
+      0 0 5px rgb(9, 9, 21),
+      0 0 10px rgb(31, 31, 70),
+      0 0 20px rgb(55, 55, 169),
+      0 0 30px rgb(29, 29, 151),
+      0 0 40px rgb(96, 96, 200),
+      0 0 80px rgb(62, 62, 244);
+  }
+
+  75% {
+    text-shadow:
+      0 0 5px rgb(128, 39, 54),
+      0 0 10px rgb(141, 44, 60),
+      0 0 20px rgb(186, 9, 39),
+      0 0 30px rgb(208, 91, 111),
+      0 0 40px rgb(230, 20, 55),
+      0 0 80px rgb(214, 147, 159);
+  }
+
+  100% {
+
+    text-shadow:
+      0 0 5px rgb(128, 39, 54),
+      0 0 10px rgb(141, 44, 60),
+      0 0 20px rgb(186, 9, 39),
+      0 0 30px rgb(156, 29, 29),
+      0 0 40px rgb(138, 42, 42),
+      0 0 80px rgba(219, 34, 34, 0.718);
+
+
+  }
+
+
+
+
+}
+
+/* h1 {
+  font-size: 6rem;
+  color: black;
+  animation: Geass 10s ease;
+}*/
+
+
+.keyframe-h2 {
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-30px)
+  }
+
+
+
+
+
+
+}
+
+
+
+@keyframes rotate {
+
+  0%,
+  50% {
+    transform: rotate(360deg);
+  }
+
+  100% {
+    transform: rotateY(0deg)
+  }
+
+
+
+
+
+
+}
+
+
+
+
+/* button:hover {
+  transform: scale(1.4);
+  transition: transform 0.3s ease-in-out;
+  background: green;
+  color: white;
+}
+
+
+ */
+
+
+
+/* .square {
+
+  width: 150px;
+  height: 150px;
+  animation: bounce 2s infinite;
+  background: blue;
+  margin: top 30px;
+
+
+
+}
+
+.rectangle {
+
+  width: 300px;
+  height: 150px;
+  animation: rotate 4s infinite;
+  background: blue;
+
+
+} */
+.ex15-wrapper {
+  perspective: 600px;
+  margin: auto;
+}
+
+.ex15 {
+  width: 200px;
+  height: 150px;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: flipBack 4s linear infinite;
+}
+
+.ex15 .front,
+.ex15 .back {
+
+  position: absolute;
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+  backface-visibility: hidden;
+  line-height: 80px;
+  font-weight: bold;
+  color: white;
+  font-size: 14px;
+}
+
+.ex15 .front {
+  background: #8e44ad;
+  transform: rotateY(180deg);
+}
+
+@keyframes flipBack {
+  0% {
+
+    transform: rotate(0deg);
+  }
+}

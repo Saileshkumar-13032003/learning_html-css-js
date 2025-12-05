@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grandparent{
+            display: flex;
+            align-items: center;
+            background-color: green;
+            height:300px;
+            width:200px;
+        }
+        #parent{
+    
+            background-color: yellow;
+            height:150px;
+            width: 100px;
+            margin-left: 50px;
+            margin-top:50px;
+
+        }
+        #child{
+     
+            background-color:red;
+            height:100px;
+            width: 50px;
+            margin-left: 30px;
+            margin-top:30px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1>Learning DOM Manipulation...</h1>
+
+    <h2>What is DOM?</h2>
+    <p>
+        DOM stands for Document Object Model in programming interface for HTML and XML.
+    </p>
+
+    <h2>What is the purpose of DOM?</h2>
+
+    <p>
+        It represents the page so that programs can chnage the document structure, style and content.
+    </p>
+
+    <h2>
+        => The DOM treats the entire HTML document as a tree structure where :-
+    </h2>
+    <ul>
+        <li>Each elemeent is a node.</li>
+        <li>HTML tags becomes element nodes.</li>
+        <li>Text becomes text nodes.</li>
+        <li>Comments beocmes comment nodes, etc.</li>
+    </ul>  -->
+
+     <!-- <div id="container">
+        <h1 id="title">Hello DOM</h1>
+        <p class="text">Welcome to DOM Manipulation</p>
+        <p class="text">Learning JavaScript.</p>
+    </div>  -->
+<!-- 
+    <div id="box"><strong>Hello</strong>World</div>
+
+    <img id="pic"
+    src=" google.png" width="100px" height="30px"/> -->
+
+    <!-- <div id="box">Hello World</div>  -->
+
+    <!-- <h1>Event Handling</h1>
+    <h2>You can make your web pages interactive using event listeners</h2>
+    <p>Event listeners are something which are attached to an elemewnt for an event(like click, mouse movement, keyboard buttons).</p>
+
+
+     <button id="btn">Click Me</button> -->
+<!-- 
+     <form action="" id="form">
+        <label for="name">Name :</label>
+        <input type="text" name="name" id="name"/>
+        <br />
+        <br />
+
+        <label for="email">Email :</label>
+        <input type="email" name="email" id="email" />
+        <br />
+        <br />
+
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password"/>
+        <br />
+        <br />
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form> -->
+
+    <!-- <div id="grandparent">
+        Outer
+        <div id="parent">
+            Middle
+            <div id="child">Inner</div>
+        </div>
+    </div> -->
+
+    <!-- Event Delegation
+    1. When you have many similar elements 
+    2. When we are adding/ removing elements dynamically -->
+
+    <!-- <ul id="list">
+        <li  id="one">One</li>
+        <li  id ="two">Two</li>
+        <li  id ="three">Three</li>
+    </ul> -->
+
+
+    
+
+    <!-- <script>
+
+        // const ul=document.getElementById("list");
+        // ul.addEventListener("click", (e) =>{
+        //     if(e.target.tagName === "LI"){
+        //         console.log('Clicked:', e.target.textContent);
+        //     }
+
+        // });
+
+        // const newItem = document.createElement("li");
+        // newItem.textContent = "Four";
+        // ul.appendChild(newItem);
+
+
+
+
+
+        // const one=document.getElementById("one");
+        // one.addEventListener("click", () =>{
+        //     console.log("Item one is clicked");
+        // });
+
+        // const two= document.getElementById("two");
+        // two.addEventListener("click", () => {
+        //     console.log("Item two is clicked");
+        // });
+        
+        // const three= document.getElementById("three");
+        // three.addEventListener("click", () => {
+        //     console.log("Item three is clicked");
+        // });
+
+
+    
+    </script> -->
+    <ul id="list"></ul>
+     
+    <!-- <script>
+        // const list=document.getElementById("list");
+        // let item=1;
+        // const interval = setInterval (() => {
+        //     const li=document.createElement("li");
+        //     li.textContent=`You have ${item} message inbox`;
+        //     list.appendChild(li);
+        //     item++;
+
+        //     if(item>5) clearInterval(interval);
+        // }, 5000);
+
+
+    </script> -->
+
+    <!-- <input
+      type="text"
+      name="username"
+      id="username"
+      placeholder="Enter your name"
+     />
+     
+     <h2 id="output"></h2>
+
+     <script>
+        let input=document.getElementById("username");
+        const output=document.getElementById("output");
+
+        input.addEventListener("change", () => {
+            const name=input.value;
+            output.textContent="Hm...";
+            setTimeout(() => {
+                output.textContent=`Hello, ${name}`;
+            }, 5000);
+        });
+    </script> -->
+    <!-- <div id="output"></div>
+    <script>
+        const person={
+            name: "Lelouch",
+            age:18,
+            city:"Pendragon",
+            profession:"Developer",
+        };
+
+        const output=document.getElementById("output");
+
+        const entries=Object.entries(person);
+        let idx=0;
+
+        const interval=setInterval(() => {
+            if (idx >= entries.lenght){
+                clearInterval(interval);
+                return;
+            }
+
+            const [key, value] =entries[idx];
+
+            const p= document.createElement("p");
+            p.textContent=`${key}: ${value}`;
+            output.appendChild(p);
+
+            idx++;
+        }, 5000);
+
+
+    </script> -->
+
+    <!-- Debounce -->
+    <!-- <input
+      type="text"
+      name="search"
+      id="search"
+      placeholder="Type to search..."
+    /> -->
+
+    <!-- Throttle
+    <div style="height:2000px; background-color: lightgray;"></div>
+    <div id="result"></div> -->
+     
+    <!-- <h1>Post Titles</h1>
+    <div id="loading">Loading posts...</div>
+    <div id="postList" class="postList"></div> -->
+
+  <div id="output">Loading...</div>
+
+
+
+  
+ 
+</body>
+</html>
+
+    
+     <script src="index1.js"></script>
+     
+       
+     
+    
+  
+
+</body>
+</html>
